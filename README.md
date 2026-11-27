@@ -54,8 +54,8 @@ Before you sign a contract, take on a partner, pick a vendor or put money into a
 
 From the rooms built between August and November 2026, as published in the case study:
 
-- **Eight counterparties diligenced:** three full rooms (a global consulting firm, an institutional asset owner and a fintech) and five lighter packages (three private equity firms and two venture-backed startups).
-- **16 personas** of the people across the table, from public sources only, each usable to rehearse the meeting before it counts.
+- **Eight counterparties researched:** three full rooms (a global consulting firm, an institutional asset owner and a fintech) and five lighter packages (three private equity firms and two venture-backed startups). Seven were met or contacted; one room was built and never used.
+- **17 personas** of the people across the table, from public sources only, each usable to rehearse the meeting before it counts.
 - **A filings bank of 36 instruments** for the asset owner, each graded by how it was verified, alongside five years of annual reports and a decade of regulatory correspondence.
 - **Faster each time.** The method moved between rooms unchanged. The second full room took three days from intake, the third took one.
 - **Honest about outcomes.** A room gets you into the meeting prepared; it does not decide the result. One room ended after the second meeting without an agreement, one counterparty has had a first meeting with no result recorded, and for one the room was built and nothing was sent.
@@ -192,7 +192,7 @@ Use: Analyze. Lever: commercial and risk. Before a negotiation, partnership talk
 
 - **Playbook or agent, and why.** Mostly a playbook (`pipeline/STANDARD.md`, briefs P0 to P10). Research fans out to agents because the reading is broad and independent; one render step writes the pages; the companion is two fixed calls per question.
 - **How it was built.** Personas that graded their own practice questions agreed with themselves, so grading moved to a separate agent. The OSINT pass was reviewed from a fresh clone by independent agents on five real executives, and the errors they found were fixed, with tests.
-- **How it's checked.** 275 tests (`npm test`). `npm run lint` fails the 16-page synthetic source room at 67/100, by design: 40+ pages are expected.
+- **How it's checked.** 275 tests (`npm test`). `npm run lint` scores the 16-page synthetic source room 80/100 and fails it, by design: 40+ pages are expected, and only 67% of its facts are verified or partly verified against a 70% target.
 - **Limits.** Card JSON is read with a regex, the fast lane defaults to an Opus-class model, and the research number check is a model. Next: structured outputs, a small fast model, a code tie-out and a labelled question set.
 
 How I build with AI: [github.com/anader298/how-i-build-with-ai](https://github.com/anader298/how-i-build-with-ai)
